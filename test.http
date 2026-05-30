@@ -1,0 +1,60 @@
+### Get all books
+GET http://localhost:4004/odata/v4/catalog/Books
+
+### Get books filtered by category
+GET http://localhost:4004/odata/v4/catalog/Books?$filter=category eq 'Programming'
+
+### Get a specific book
+GET http://localhost:4004/odata/v4/catalog/Books(1)
+
+### Create a new book
+POST http://localhost:4004/odata/v4/catalog/Books
+Content-Type: application/json
+
+{
+  "ID": 6,
+  "title": "Learning SAP CAP",
+  "author": "SAP Team",
+  "price": 800,
+  "stock": 100,
+  "category": "Programming"
+}
+
+### Update a book
+PATCH http://localhost:4004/odata/v4/catalog/Books(1)
+Content-Type: application/json
+
+{
+  "price": 499,
+  "stock": 25
+}
+
+### Delete a book
+DELETE http://localhost:4004/odata/v4/catalog/Books(6)
+
+### Get all authors
+GET http://localhost:4004/odata/v4/catalog/Authors
+
+### Search for books by author
+GET http://localhost:4004/odata/v4/catalog/Books?$filter=author eq 'SAP Team'
+
+### Get books with price greater than 500
+GET http://localhost:4004/odata/v4/catalog/Books?$filter=price gt 500
+
+### Get books with descending order of price
+GET http://localhost:4004/odata/v4/catalog/Books?$orderby=price desc
+
+### Reviews Endpoints
+POST http://localhost:4004/odata/v4/catalog/Reviews
+Content-Type: application/json
+
+{
+  "ID": 1,
+  "bookId": 1,
+  "reviewer": "Priya",
+  "rating": 5,
+  "comment": "Excellent book on clean coding practices!"
+}
+
+### Get reviews for a specific book
+GET http://localhost:4004/odata/v4/catalog/Reviews?$filter=bookId eq 1

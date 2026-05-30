@@ -1,0 +1,130 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Books
+# @name Books_GET
+GET {{server}}/odata/v4/catalog/Books
+Authorization: Basic {{username}}:{{password}}
+
+
+### Books
+# @name Books_POST
+POST {{server}}/odata/v4/catalog/Books
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 27594063,
+  "title": "title-27594063",
+  "author": "author-27594063",
+  "price": 26522518.45,
+  "stock": 57,
+  "category": "category-27594063"
+}
+
+
+### Books
+# @name Books_PATCH
+PATCH {{server}}/odata/v4/catalog/Books/27594063
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 27594063,
+  "title": "title-27594063",
+  "author": "author-27594063",
+  "price": 26522518.45,
+  "stock": 57,
+  "category": "category-27594063"
+}
+
+
+### Books
+# @name Books_DELETE
+DELETE {{server}}/odata/v4/catalog/Books/27594063
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Authors
+# @name Authors_GET
+GET {{server}}/odata/v4/catalog/Authors
+Authorization: Basic {{username}}:{{password}}
+
+
+### Authors
+# @name Authors_POST
+POST {{server}}/odata/v4/catalog/Authors
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 11516005,
+  "name": "name-11516005",
+  "country": "country-11516005"
+}
+
+
+### Authors
+# @name Authors_PATCH
+PATCH {{server}}/odata/v4/catalog/Authors/11516005
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 11516005,
+  "name": "name-11516005",
+  "country": "country-11516005"
+}
+
+
+### Authors
+# @name Authors_DELETE
+DELETE {{server}}/odata/v4/catalog/Authors/11516005
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Reviews
+# @name Reviews_GET
+GET {{server}}/odata/v4/catalog/Reviews
+Authorization: Basic {{username}}:{{password}}
+
+
+### Reviews
+# @name Reviews_POST
+POST {{server}}/odata/v4/catalog/Reviews
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 30340663,
+  "bookId": 15,
+  "reviewer": "reviewer-30340663",
+  "rating": 36,
+  "comment": "comment-30340663"
+}
+
+
+### Reviews
+# @name Reviews_PATCH
+PATCH {{server}}/odata/v4/catalog/Reviews/30340663
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 30340663,
+  "bookId": 15,
+  "reviewer": "reviewer-30340663",
+  "rating": 36,
+  "comment": "comment-30340663"
+}
+
+
+### Reviews
+# @name Reviews_DELETE
+DELETE {{server}}/odata/v4/catalog/Reviews/30340663
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
